@@ -1,0 +1,27 @@
+{
+  "name": "sistema-dizimo",
+  "private": true,
+  "packageManager": "pnpm@9.7.0",
+  "scripts": {
+    "configurar": "node scripts/configurar.mjs",
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "db:types": "supabase gen types typescript --local > packages/core/src/types/database.ts"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.9",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "overrides": {
+      "react": "18.2.0",
+      "react-dom": "18.2.0"
+    }
+  }
+}

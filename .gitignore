@@ -1,0 +1,19 @@
+node_modules/
+.turbo/
+dist/
+.next/
+.expo/
+*.tsbuildinfo
+
+# supabase local
+supabase/.branches/
+supabase/.temp/
+
+# env — nunca versiona segredo (a service key MORA aqui e não pode vazar)
+.env
+.env.local
+*.env
+
+# ide / os
+.DS_Store
+.vscode/

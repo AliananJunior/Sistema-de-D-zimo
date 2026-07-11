@@ -1,0 +1,73 @@
+/* Sagrado Moderno — painel admin em escala azul monocromática, títulos serifados.
+   Tudo em variável pra manter a identidade coesa entre as telas. */
+:root {
+  --branco: #ffffff;
+  --neve: #f6f8fc;
+  --azul-900: #0b1e3f;
+  --azul-700: #16386e;
+  --azul-500: #25579e;
+  --azul-300: #6c8fc7;
+  --azul-100: #dce6f5;
+  --ouro: #c9a227;
+  --texto: #1a2438;
+  --texto-fraco: #5b6786;
+  --borda: #d9e1ee;
+  --erro: #b23b3b;
+  --sucesso: #2e7d5b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--neve);
+  color: var(--texto);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+h1, h2, h3 { font-family: Spectral, Georgia, serif; color: var(--azul-900); }
+
+a { color: var(--azul-500); text-decoration: none; }
+
+.cartao {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.botao {
+  background: var(--azul-700);
+  color: var(--branco);
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.botao:disabled { opacity: 0.55; cursor: not-allowed; }
+.botao-fantasma {
+  background: transparent;
+  color: var(--azul-700);
+  border: 1px solid var(--borda);
+}
+
+.campo { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.campo label { font-weight: 600; font-size: 14px; }
+.campo input {
+  padding: 12px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  font-size: 15px;
+}
+.campo input[aria-invalid="true"] { border-color: var(--erro); }
+.campo .erro-msg { color: var(--erro); font-size: 13px; }
+
+.tabela { width: 100%; border-collapse: collapse; }
+.tabela th, .tabela td { text-align: left; padding: 12px; border-bottom: 1px solid var(--borda); }
+.tabela th { color: var(--texto-fraco); font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.selo { padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.selo-pendente { background: #fff3d6; color: #8a6d1a; }
+.selo-ativo { background: #e2f1e9; color: var(--sucesso); }
+.selo-suspenso { background: #f6e0e0; color: var(--erro); }

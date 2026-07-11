@@ -1,0 +1,21 @@
+project_id = "sistema-dizimo"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+# operador loga com e-mail/senha provisionados pelo admin
+enable_signup = false
+
+[functions.provisionar-operador]
+verify_jwt = true

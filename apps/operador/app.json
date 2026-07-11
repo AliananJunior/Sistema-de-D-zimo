@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Dízimo",
+    "slug": "dizimo-operador",
+    "scheme": "dizimo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0B1E3F"
+    },
+    "plugins": ["expo-router", "expo-font"],
+    "extra": {
+      "supabaseUrl": "PREENCHER_VIA_ENV",
+      "supabaseAnonKey": "PREENCHER_VIA_ENV"
+    }
+  }
+}
