@@ -8,6 +8,7 @@ const NAV = [
   { href: "/paroquianos", rotulo: "Paroquianos" },
   { href: "/operadores", rotulo: "Operadores" },
   { href: "/relatorios", rotulo: "Relatórios" },
+  { href: "/configuracoes", rotulo: "Configurações" },
 ];
 
 export default async function PainelLayout({ children }: { children: React.ReactNode }) {
