@@ -129,8 +129,10 @@ Ou tudo de uma vez: `pnpm test`, `pnpm typecheck`.
   **variável de ambiente**, lido de `.env`.
 - O **`.env` é ignorado pelo git** (`.gitignore`) desde o primeiro commit. O que
   vai pro repositório é só o **`.env.example`** com as chaves em branco.
-- Reconfigurar a qualquer momento: **`pnpm configurar`** (a "janela de perguntas"
-  que grava no `.env` sozinha).
+- Reconfigurar a qualquer momento, de dois jeitos:
+  - **`pnpm configurar`** — a "janela de perguntas" no terminal, grava o `.env` sozinha.
+  - **Painel → Configurações** — tela do admin (`/configuracoes`) pra editar URL +
+    anon key; salva no mesmo `.env` local (pede reiniciar o servidor pra aplicar).
 - A **anon key** e a **URL** *podem* ir pro app — são públicas por design e a
   segurança de verdade é a **RLS** no banco. Já a **service role key** e o
   **access token** (`sbp_...`) **nunca** entram no repo nem no app: vivem só no
